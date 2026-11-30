@@ -1,0 +1,14 @@
+{
+  "v": 3,
+  "createdOnFiles": {"v": 1, "at": "2026-11-29T00:00:00Z"},
+  "title": "VP for IT Org Charts",
+  "launch": {"view": "canvas"},
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {"x": 0, "y": 0, "w": 1840, "h": 760, "title": "Hierarchical Org Chart"},
+    "Functional.dc.html": {"x": 1960, "y": 0, "w": 1180, "h": 860, "title": "Functional Collaboration Chart"}
+  },
+  "order": ["Main.dc.html", "Functional.dc.html"],
+  "notes": {},
+  "designSystems": []
+}
