@@ -5,9 +5,9 @@
   "launch": {"view": "canvas"},
   "pages": [],
   "boards": {
-    "Main.dc.html": {"x": 0, "y": 0, "w": 1088, "h": 1306, "title": "Hierarchical Org Chart"},
+    "Main.dc.html": {"x": 0, "y": 0, "w": 1088, "h": 1226, "title": "Hierarchical Org Chart"},
     "Functional.dc.html": {"x": 1188, "y": 0, "w": 1180, "h": 860, "title": "Functional Collaboration Chart"},
-    "Detailed.dc.html": {"x": 0, "y": 1406, "w": 1108, "h": 3320, "title": "Full Position Chart (All Roles)"}
+    "Detailed.dc.html": {"x": 0, "y": 1326, "w": 5100, "h": 738, "title": "Full Position Chart (All Roles)"}
   },
   "order": ["Main.dc.html", "Functional.dc.html", "Detailed.dc.html"],
   "notes": {},
